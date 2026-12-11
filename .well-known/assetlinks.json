@@ -8,21 +8,8 @@
       "namespace": "android_app",
       "package_name": "app.netlify.pempekhafish.twa",
       "sha256_cert_fingerprints": [
-        "9F:85:22:AE:BC:DF:20:1F:A8:D8:E1:1C:A0:23:26:59:E3:96:3E:A0:2C:82:0F:40:24:53:F8:B2:53:E3:A8:87"
-      ]
-    }
-  },
-  {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "app.netlify.pempekhafish.kurir",
-      "sha256_cert_fingerprints": [
-        "32:3C:8E:8A:B8:43:8A:5F:FD:EC:6B:B5:24:0D:A3:5D:60:4F:66:94:A6:29:E4:A2:27:26:E6:99:27:C7:85:6B"
+        "E7:E7:1F:AF:02:9D:F6:9F:3F:1A:95:7C:CC:4D:FA:72:44:B7:90:9E:32:32:EA:D1:68:98:9C:97:A9:19:9A:5F"
       ]
     }
   }
 ]
-
